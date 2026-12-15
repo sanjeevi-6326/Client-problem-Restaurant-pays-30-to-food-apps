@@ -1,0 +1,21 @@
+item,category,app_price,food_cost,units_per_day
+Chicken Biryani,Rice,280,105,62
+Veg Biryani,Rice,220,70,30
+Mutton Biryani,Rice,380,190,14
+Butter Chicken,Curry,300,120,28
+Paneer Butter Masala,Curry,260,95,30
+Chicken 65,Starter,240,80,33
+Gobi Manchurian,Starter,190,55,20
+Veg Fried Rice,Rice,180,50,22
+Chicken Fried Rice,Rice,220,75,26
+Parotta (2 pcs),Bread,60,18,48
+Chicken Kothu Parotta,Bread,210,70,18
+Dal Tadka,Curry,170,40,10
+Fish Curry Meal,Meals,320,185,6
+Prawn Masala,Curry,420,305,5
+Tandoori Chicken Half,Starter,290,130,11
+Garlic Naan,Bread,50,12,24
+Veg Meals Combo,Meals,150,65,17
+Gulab Jamun,Dessert,90,20,9
+Lime Soda,Drink,70,14,20
+Mango Lassi,Drink,110,50,7
